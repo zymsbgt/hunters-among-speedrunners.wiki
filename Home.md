@@ -1,6 +1,6 @@
 # Hunters Among Speedrunners
 
-1. ** Quick Setup Guide**
+1. **Quick Setup Guide**
 
 For tl;dr people, please follow these instructions before the game
 starts
