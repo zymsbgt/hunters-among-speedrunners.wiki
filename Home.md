@@ -10,8 +10,8 @@ To play Hunters Among Speedrunners, you’ll need:
 For Modrinth compatible launchers (eg PolyMC, ATLauncher): 
 
 - A microphone
-- [*This
-  modpack*](https://github.com/IntoTheVoid-900/hunters-among-speedrunners-client-pack/releases/download/mr-1.0/HAS.Client.mrpack)
+- [This
+  modpack](https://github.com/IntoTheVoid-900/hunters-among-speedrunners-client-pack/releases/download/mr-1.0/HAS.Client.mrpack)
 
 For CurseForge compatible launchers (eg GDLauncher, CurseForge
 launcher):
@@ -24,16 +24,16 @@ launcher):
 <!-- end list -->
 
 - A microphone
-- [*This
-  modpack*](https://github.com/IntoTheVoid-900/hunters-among-speedrunners-client-pack/releases/download/cf-2.0/HAS.Client.zip)
+- [This
+  modpack](https://github.com/IntoTheVoid-900/hunters-among-speedrunners-client-pack/releases/download/cf-2.0/HAS.Client.zip)
 
 For other launchers (eg Minecraft launcher): 
 
 - A microphone
 - 1.16.5 Fabric client
-  ([*https://fabricmc.net/use/*](https://fabricmc.net/use/) )
+  ([https://fabricmc.net/use/*](https://fabricmc.net/use/) )
 - Fabric
-  API([*https://www.curseforge.com/minecraft/mc-mods/fabric-api*](https://www.curseforge.com/minecraft/mc-mods/fabric-api))
+  API([https://www.curseforge.com/minecraft/mc-mods/fabric-api*](https://www.curseforge.com/minecraft/mc-mods/fabric-api))
 - The voice chat mod that your server admin is using (if you’re
   playing my playtests, this is Plasmo Voice:
   [*https://www.curseforge.com/minecraft/mc-mods/plasmo-voice*](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice/)
